@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.log
+.env
+
+*.db
+app/storage/
+model_registry/vit-cats-vs-dogs/
+

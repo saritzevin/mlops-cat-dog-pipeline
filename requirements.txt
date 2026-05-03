@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+requests
+pillow
+boto3
+transformers
+torch
+python-dotenv
+mlflow
+pydantic
