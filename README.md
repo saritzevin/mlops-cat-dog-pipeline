@@ -59,10 +59,11 @@ PostgreSQL (predictions + pipeline_runs)
 ## Features
 
 ### Data Ingestion
-- Pulls images from an external source (simulated Unsplash)
+- Uses deterministic seeded Unsplash pages to simulate a paginated external source
 - Handles idempotency via `external_id`
+- Downloads images with retry and exponential backoff
+- Handles partial failures per image without stopping the entire ingestion run
 - Stores raw metadata and image references
-- Supports retry logic and partial failure handling
 
 ### Data Modeling
 - `raw_images` – original metadata and source references  
